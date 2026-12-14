@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/bigquery v1.72.0
 	github.com/pkg/errors v0.9.1
 	github.com/qor5/go-que v1.2.0
-	github.com/qor5/x/v3 v3.4.3
+	github.com/qor5/x/v3 v3.5.0
 	github.com/samber/lo v1.52.0
 	github.com/stretchr/testify v1.12.1
 	github.com/theplant/appkit v0.0.0-20251216060755-5c38a5ab9c14
@@ -113,7 +113,6 @@ require (
 	github.com/pierrec/lz4/v4 v4.1.22 // indirect
 	github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 // indirect
 	github.com/qor5/confx v0.0.0-20260810031108-8d9c78bbd3fb // indirect
-	github.com/qor5/go-bus v0.2.0 // indirect
 	github.com/redis/go-redis/v9 v9.16.0 // indirect
 	github.com/rs/cors v1.11.1 // indirect
 	github.com/rs/xid v1.6.0 // indirect
